@@ -1,0 +1,9 @@
+*{
+    box-sizing: border-box;
+}
+.height1{
+    height: 300px;
+}
+.height2{
+    height: 340px;
+}
